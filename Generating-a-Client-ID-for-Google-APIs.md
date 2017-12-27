@@ -11,5 +11,5 @@ To review remote branches using Google Sheets, `git-housekeeper` needs access to
 9. Go to the **Library** page using the navigation on the left
 10. Search for and enable the **Google Drive API** and **Google Sheets API**
 11. Rename the JSON downloaded in step 8 to **google_client_secret.json** and move it to one of the following locations:
-  * `<user home directory>/.credentials/`
-  * the working directory from which you run git-housekeeper
+    * `<user home directory>/.credentials/`
+    * the working directory from which you run git-housekeeper
